@@ -1,0 +1,25 @@
+# Sample URLs for Testing
+
+# Legitimate URLs (Safe)
+https://www.google.com
+https://www.github.com
+https://www.microsoft.com
+https://www.amazon.com
+https://www.wikipedia.org
+https://www.stackoverflow.com
+https://www.reddit.com
+https://www.linkedin.com
+https://www.apple.com
+https://www.netflix.com
+
+# Suspicious/Phishing URL Patterns (Do NOT visit these!)
+http://paypal-verify.tk/login
+http://amazon-security.ml/update
+http://192.168.1.1/banking/login.php
+http://secure.paypal.phishing-site.com/login
+http://apple-support.ga/unlock
+http://microsoft-account.cf/verify
+http://secure-login-verify-account-bank.com/update
+http://bit.ly/phish123
+http://paypa1.com/login
+http://g00gle.com/signin
